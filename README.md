@@ -2,11 +2,9 @@
 
 ### Are you making the choice, or is the interface making it for you?
 
-An interactive exploration of digital manipulation, behavioral psychology, and the hidden power of interface design.
+**An interactive exploration of digital manipulation, behavioral psychology, and the hidden power of interface design.**
 
-<p align="center">
-  <strong>SEE THE INTERFACE. QUESTION THE DESIGN. RETHINK THE CHOICE.</strong>
-</p>
+\<p align="center">   \<a href="[https://nt-12354.github.io/IASC-1/](https://nt-12354.github.io/IASC-1/)">\<strong>↗ EXPLORE THE LIVE EXPERIENCE\</strong>\</a>   \&nbsp; | \&nbsp;   \<a href="[https://github.com/NT-12354/IASC-1](https://github.com/NT-12354/IASC-1)">VIEW SOURCE CODE\</a> \</p>
 
 ---
 
@@ -18,32 +16,26 @@ But what happens when the interface itself is designed to influence the outcome?
 
 **CHOICE//SHIFT** explores the world of *dark patterns* — deceptive design techniques that manipulate, pressure, or mislead users into making decisions they might not otherwise make.
 
-The project explores how seemingly insignificant interface decisions can influence human behavior, autonomy, and digital experiences.
+The project investigates how seemingly insignificant interface decisions can influence human behavior, autonomy, and digital experiences.
 
-![A maze representing the complexity of digital choices](https://i.blogs.es/f264f9/patrones-oscuros/650_1200.jpg)
-
-<p align="center">
-  <em>Not every choice is as straightforward as it appears.</em>
-</p>
+Because not every choice is as straightforward as it appears.
 
 ## 002 — THE QUESTION
 
-**When does design stop guiding our decisions and start controlling them?**
+> When does design stop guiding our decisions and start controlling them?
 
 Digital interfaces are not neutral spaces. The placement of a button, the wording of a notification, the visibility of an option, or the structure of a cancellation process can all influence how people behave.
-
-![Digital puppetry representing the hidden influence of technology](https://miro.medium.com/v2/resize:fit:1400/1*uRoHwRvX6pKwT54Rx7ia9Q.jpeg)
 
 CHOICE//SHIFT turns this question into an interactive experience, allowing visitors to explore deceptive design, recognize manipulation, and understand the psychology behind digital decision-making.
 
 ## 003 — EXPLORE THE EXPERIENCE
 
-| EXPERIENCE | DESCRIPTION |
-|:---|:---|
-| **The Exhibition** | Explore different forms of digital dark patterns through interactive demonstrations. |
-| **The Experiment** | Test your ability to recognize manipulative interface design. |
-| **The Redesign Lab** | Transform deceptive interfaces into transparent and user-friendly alternatives. |
-| **Awareness Profile** | Discover your results and reflect on your ability to identify digital manipulation. |
+| EXPERIENCE            | DESCRIPTION                                                                          |
+| :-------------------- | :----------------------------------------------------------------------------------- |
+| **The Exhibition**    | Explore different forms of digital dark patterns through interactive demonstrations. |
+| **The Experiment**    | Test your ability to recognize manipulative interface design.                        |
+| **The Redesign Lab**  | Transform deceptive interfaces into transparent and user-friendly alternatives.      |
+| **Awareness Profile** | Discover your results and reflect on your ability to identify digital manipulation.  |
 
 ## 004 — THE THINKING BEHIND THE DESIGN
 
@@ -65,10 +57,10 @@ Rethinking how technology can support informed, independent, and transparent use
 
 Built using:
 
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
+- **React** — Component-based user interfaces.
+- **TypeScript** — Structured, type-safe development.
+- **Vite** — Fast development and production builds.
+- **Tailwind CSS** — Responsive interface styling.
 
 ## 006 — GETTING STARTED
 
@@ -96,7 +88,7 @@ Start the development server:
 npm run dev
 ```
 
-To create a production build:
+Create a production build:
 
 ```bash
 npm run build
@@ -104,12 +96,12 @@ npm run build
 
 ## 007 — IMAGE CREDITS
 
-The visual references used in this README:
+Visual references used in this project:
 
-- [Dark patterns maze illustration — Xataka](https://www.xataka.com/privacidad/patrones-oscuros-asi-como-amazon-booking-ryanair-nos-enganan-diseno-web-tramposo-1)
-- [Digital puppetry illustration — Royce Tian, Medium](https://medium.com/marketing-in-the-age-of-digital/stop-being-the-product-of-social-media-35f8f7f57088)
+- Dark patterns maze illustration — Xataka.
+- Digital puppetry illustration — Royce Tian, Medium.
 
-Images are externally hosted by their respective publishers.
+Images are credited to their respective publishers and creators.
 
 ## 008 — THE VISION
 
@@ -121,14 +113,14 @@ CHOICE//SHIFT is an invitation to look beyond the screen, question the design, a
 
 ---
 
-<p align="center">
-  <strong>CHOICE//SHIFT</strong>
-  <br><br>
-  SEE THE INTERFACE.
-  <br>
-  QUESTION THE DESIGN.
-  <br>
-  RETHINK THE CHOICE.
-  <br><br>
-  <sub>AN EXPERIMENT IN DIGITAL AWARENESS.</sub>
-</p>
+\<p align="center">
+&#x20; \<strong>CHOICE//SHIFT\</strong>
+&#x20; \<br/>
+&#x20; SEE THE INTERFACE.
+&#x20; \<br/>
+&#x20; QUESTION THE DESIGN.
+&#x20; \<br/>
+&#x20; RETHINK THE CHOICE.
+&#x20; \<br/>\<br/>
+&#x20; \<em>An experiment in digital awareness.\</em>
+\</p>
