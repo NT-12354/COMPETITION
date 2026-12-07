@@ -2,9 +2,11 @@
 
 ### Are you making the choice, or is the interface making it for you?
 
-**An interactive exploration of digital manipulation, behavioral psychology, and the hidden power of interface design.**
+An interactive exploration of digital manipulation, behavioral psychology, and the hidden power of interface design.
 
-\<p align="center">   \<a href="[https://nt-12354.github.io/IASC-1/](https://nt-12354.github.io/IASC-1/)">\<strong>↗ EXPLORE THE LIVE EXPERIENCE\</strong>\</a>   \&nbsp; | \&nbsp;   \<a href="[https://github.com/NT-12354/IASC-1](https://github.com/NT-12354/IASC-1)">VIEW SOURCE CODE\</a> \</p>
+![Dark Patterns — CHOICE//SHIFT](https://miro.medium.com/v2/resize%3Afit%3A1200/1%2AlqDq1n9VaJ20vrjMt_Zhww.jpeg)
+
+**[↗ EXPLORE THE LIVE DEMO](https://nt-12354.github.io/IASC-1/)** · **[VIEW SOURCE CODE](https://github.com/NT-12354/IASC-1)**
 
 ---
 
@@ -18,7 +20,7 @@ But what happens when the interface itself is designed to influence the outcome?
 
 The project investigates how seemingly insignificant interface decisions can influence human behavior, autonomy, and digital experiences.
 
-Because not every choice is as straightforward as it appears.
+*Not every choice is as straightforward as it appears.*
 
 ## 002 — THE QUESTION
 
@@ -30,12 +32,12 @@ CHOICE//SHIFT turns this question into an interactive experience, allowing visit
 
 ## 003 — EXPLORE THE EXPERIENCE
 
-| EXPERIENCE            | DESCRIPTION                                                                          |
-| :-------------------- | :----------------------------------------------------------------------------------- |
-| **The Exhibition**    | Explore different forms of digital dark patterns through interactive demonstrations. |
-| **The Experiment**    | Test your ability to recognize manipulative interface design.                        |
-| **The Redesign Lab**  | Transform deceptive interfaces into transparent and user-friendly alternatives.      |
-| **Awareness Profile** | Discover your results and reflect on your ability to identify digital manipulation.  |
+| EXPERIENCE | DESCRIPTION |
+|:---|:---|
+| **The Exhibition** | Explore different forms of digital dark patterns through interactive demonstrations. |
+| **The Experiment** | Test your ability to recognize manipulative interface design. |
+| **The Redesign Lab** | Transform deceptive interfaces into transparent and user-friendly alternatives. |
+| **Awareness Profile** | Discover your results and reflect on your ability to identify digital manipulation. |
 
 ## 004 — THE THINKING BEHIND THE DESIGN
 
@@ -55,12 +57,10 @@ Rethinking how technology can support informed, independent, and transparent use
 
 ## 005 — THE TECHNOLOGY
 
-Built using:
-
-- **React** — Component-based user interfaces.
-- **TypeScript** — Structured, type-safe development.
-- **Vite** — Fast development and production builds.
-- **Tailwind CSS** — Responsive interface styling.
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
 
 ## 006 — GETTING STARTED
 
@@ -82,13 +82,13 @@ Install dependencies:
 npm install
 ```
 
-Start the development server:
+Run the development server:
 
 ```bash
 npm run dev
 ```
 
-Create a production build:
+Build for production:
 
 ```bash
 npm run build
@@ -96,12 +96,8 @@ npm run build
 
 ## 007 — IMAGE CREDITS
 
-Visual references used in this project:
-
-- Dark patterns maze illustration — Xataka.
-- Digital puppetry illustration — Royce Tian, Medium.
-
-Images are credited to their respective publishers and creators.
+- First illustration: Lighittha, [Detect Guard: Hall of SHAME](https://medium.com/@ligpersonalmail/detect-guard-hall-of-shame-3961218ffce1), Medium.
+- Second illustration: Getty Images — original asset attribution and usage rights to be verified.
 
 ## 008 — THE VISION
 
@@ -113,14 +109,8 @@ CHOICE//SHIFT is an invitation to look beyond the screen, question the design, a
 
 ---
 
-\<p align="center">
-&#x20; \<strong>CHOICE//SHIFT\</strong>
-&#x20; \<br/>
-&#x20; SEE THE INTERFACE.
-&#x20; \<br/>
-&#x20; QUESTION THE DESIGN.
-&#x20; \<br/>
-&#x20; RETHINK THE CHOICE.
-&#x20; \<br/>\<br/>
-&#x20; \<em>An experiment in digital awareness.\</em>
-\</p>
+**CHOICE//SHIFT**
+
+*SEE THE INTERFACE. QUESTION THE DESIGN. RETHINK THE CHOICE.*
+
+An experiment in digital awareness.
