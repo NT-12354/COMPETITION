@@ -4,7 +4,7 @@
 
 An interactive exploration of digital manipulation, behavioral psychology, and the hidden power of interface design.
 
-![Dark Patterns — CHOICE//SHIFT](https://miro.medium.com/v2/resize:fit:1200/1*LqDq1n9VaJ20vrjMt_Zhww.jpeg)
+![Dark Patterns — CHOICE//SHIFT](public/images/dark-patterns.jpg)
 
 **[↗ EXPLORE THE LIVE DEMO](https://nt-12354.github.io/COMPETITION/)** · **[VIEW SOURCE CODE](https://github.com/NT-12354/COMPETITION)**
 
