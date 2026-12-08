@@ -4,9 +4,9 @@
 
 An interactive exploration of digital manipulation, behavioral psychology, and the hidden power of interface design.
 
-![Dark Patterns — CHOICE//SHIFT](https://miro.medium.com/v2/resize%3Afit%3A1200/1%2AlqDq1n9VaJ20vrjMt_Zhww.jpeg)
+![Dark Patterns — CHOICE//SHIFT](https://miro.medium.com/v2/resize:fit:1200/1*LqDq1n9VaJ20vrjMt_Zhww.jpeg)
 
-**[↗ EXPLORE THE LIVE DEMO]([https://nt-12354.github.io/IASC-1/](https://nt-12354.github.io/COMPETITION/)** · **[VIEW SOURCE CODE](https://github.com/NT-12354/IASC-1](https://github.com/NT-12354/COMPETITION))**
+**[↗ EXPLORE THE LIVE DEMO](https://nt-12354.github.io/COMPETITION/)** · **[VIEW SOURCE CODE](https://github.com/NT-12354/COMPETITION)**
 
 ---
 
@@ -67,13 +67,13 @@ Rethinking how technology can support informed, independent, and transparent use
 Clone the repository:
 
 ```bash
-git clone https://github.com/NT-12354/IASC-1.git
+git clone https://github.com/NT-12354/COMPETITION.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd IASC-1
+cd COMPETITION
 ```
 
 Install dependencies:
